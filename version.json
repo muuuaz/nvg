@@ -1,0 +1,13 @@
+{
+  "name": "R3PRO OS",
+  "version": "6.1.0",
+  "release_date": "2026-12-12",
+  "base": "R3PRO OS 6.0",
+  "notes": [
+    "Home screen widgets can be reordered by drag and drop and selectively hidden",
+    "App drawer supports drag-to-reorder with local persistence",
+    "Home personalization panel with adjustable app icon size",
+    "Smooth lightweight page transitions with reduced-motion support",
+    "All existing R3PRO OS 6.0 and legacy modules preserved"
+  ]
+}
